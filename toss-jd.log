@@ -1,0 +1,230 @@
+2026-12-15 13:21:58,127 INFO KRW buying power=1086460; estimated buy principal=87440
+2026-12-15 13:21:58,128 INFO mode=DRY_RUN accountSeq=1 eligibleOrders=8
+2026-12-15 13:21:58,128 INFO DRY_RUN BUY 0243M0 x 1 at MARKET; currentPrice=6450; orderAmount=-9800
+2026-12-15 13:21:58,128 INFO DRY_RUN BUY 0220B0 x 1 at MARKET; currentPrice=8490; orderAmount=-15160
+2026-12-15 13:21:58,128 INFO DRY_RUN BUY 0198A0 x 2 at MARKET; currentPrice=6095; orderAmount=-12610
+2026-12-15 13:21:58,129 INFO DRY_RUN BUY 498400 x 1 at MARKET; currentPrice=13480; orderAmount=-17200
+2026-12-15 13:21:58,129 INFO DRY_RUN BUY 0094M0 x 1 at MARKET; currentPrice=11410; orderAmount=-18740
+2026-12-15 13:21:58,129 INFO DRY_RUN BUY 0262B0 x 1 at MARKET; currentPrice=8325; orderAmount=-9325
+2026-12-15 13:21:58,130 INFO DRY_RUN BUY 0177R0 x 2 at MARKET; currentPrice=6855; orderAmount=-19735
+2026-12-15 13:21:58,130 INFO DRY_RUN BUY 472150 x 1 at MARKET; currentPrice=13385; orderAmount=-14265
+2026-12-15 13:21:58,130 INFO Dry run complete; no orders were submitted
+2026-12-15 13:52:41,355 INFO KRW buying power=1086460; estimated buy principal=66370
+2026-12-15 13:52:41,356 INFO mode=DRY_RUN accountSeq=1 eligibleOrders=6
+2026-12-15 13:52:41,357 INFO DRY_RUN BUY 0198A0 x 1 at MARKET; currentPrice=6120; orderAmount=-8560
+2026-12-15 13:52:41,357 INFO DRY_RUN BUY 498400 x 1 at MARKET; currentPrice=13460; orderAmount=-19400
+2026-12-15 13:52:41,358 INFO DRY_RUN BUY 0094M0 x 1 at MARKET; currentPrice=11405; orderAmount=-19170
+2026-12-15 13:52:41,358 INFO DRY_RUN BUY 0262B0 x 1 at MARKET; currentPrice=8315; orderAmount=-10515
+2026-12-15 13:52:41,359 INFO DRY_RUN BUY 0177R0 x 2 at MARKET; currentPrice=6855; orderAmount=-19735
+2026-12-15 13:52:41,359 INFO DRY_RUN BUY 472150 x 1 at MARKET; currentPrice=13360; orderAmount=-17040
+2026-12-15 13:52:41,359 INFO Dry run complete; no orders were submitted
+2026-12-15 14:01:42,261 INFO KRW buying power=1086460; estimated buy principal=18350
+2026-12-15 14:01:42,262 INFO mode=DRY_RUN accountSeq=1 eligibleOrders=2
+2026-12-15 14:01:42,262 INFO DRY_RUN BUY 0094M0 x 1 at MARKET; currentPrice=11435; orderAmount=-16590
+2026-12-15 14:01:42,262 INFO DRY_RUN BUY 0177R0 x 1 at MARKET; currentPrice=6915; orderAmount=-11155
+2026-12-15 14:01:42,262 INFO Dry run complete; no orders were submitted
+2026-12-15 14:51:01,556 INFO mode=EXECUTE accountSeq=1 eligibleOrders=3
+2026-12-15 14:51:01,557 INFO SUBMIT SELL 0220B0 x 1 at MARKET; currentPrice=8735; orderAmount=13260
+2026-12-15 14:51:01,557 INFO SUBMIT SELL 0198A0 x 2 at MARKET; currentPrice=6250; orderAmount=12500
+2026-12-15 14:51:01,557 INFO SUBMIT SELL 0223A0 x 3 at MARKET; currentPrice=7470; orderAmount=23390
+2026-12-15 14:51:01,695 INFO ACCEPTED SELL 0220B0 x 1
+2026-12-15 14:51:02,357 INFO ACCEPTED SELL 0198A0 x 2
+2026-12-15 14:51:02,988 INFO ACCEPTED SELL 0223A0 x 3
+2026-12-15 14:51:03,489 INFO Submission pass complete; check order status in Toss Securities
+2026-12-15 15:19:31,491 INFO mode=EXECUTE accountSeq=1 eligibleOrders=3
+2026-12-15 15:19:31,492 INFO SUBMIT SELL 0220B0 x 1 at MARKET; currentPrice=8835; orderAmount=16025
+2026-12-15 15:19:31,493 INFO SUBMIT SELL 0198A0 x 1 at MARKET; currentPrice=6290; orderAmount=6400
+2026-12-15 15:19:31,493 INFO SUBMIT SELL 0223A0 x 1 at MARKET; currentPrice=7530; orderAmount=9020
+2026-12-15 15:19:31,629 INFO ACCEPTED SELL 0220B0 x 1
+2026-12-15 15:19:32,373 INFO ACCEPTED SELL 0198A0 x 1
+2026-12-15 15:19:33,027 INFO ACCEPTED SELL 0223A0 x 1
+2026-12-15 15:19:33,528 INFO Submission pass complete; check order status in Toss Securities
+2026-12-16 09:52:25,501 INFO KRW buying power=1152767; estimated buy principal=59020
+2026-12-16 09:52:25,502 INFO mode=EXECUTE accountSeq=1 eligibleOrders=5
+2026-12-16 09:52:25,502 INFO SUBMIT BUY 0198A0 x 2 at MARKET; currentPrice=6180; orderAmount=-17380
+2026-12-16 09:52:25,502 INFO SUBMIT BUY 498400 x 1 at MARKET; currentPrice=13500; orderAmount=-15000
+2026-12-16 09:52:25,502 INFO SUBMIT BUY 0094M0 x 1 at MARKET; currentPrice=11440; orderAmount=-16160
+2026-12-16 09:52:25,503 INFO SUBMIT BUY 0262B0 x 1 at MARKET; currentPrice=8330; orderAmount=-8730
+2026-12-16 09:52:25,503 INFO SUBMIT BUY 472150 x 1 at MARKET; currentPrice=13390; orderAmount=-13710
+2026-12-16 09:52:25,671 INFO ACCEPTED BUY 0198A0 x 2
+2026-12-16 09:52:26,309 INFO ACCEPTED BUY 498400 x 1
+2026-12-16 09:52:26,985 INFO ACCEPTED BUY 0094M0 x 1
+2026-12-16 09:52:27,647 INFO ACCEPTED BUY 0262B0 x 1
+2026-12-16 09:52:28,283 INFO ACCEPTED BUY 472150 x 1
+2026-12-16 09:52:28,784 INFO Submission pass complete; check order status in Toss Securities
+2026-12-16 09:52:36,978 INFO No eligible non-zero-quantity orders. mode=EXECUTE
+2026-12-16 09:52:52,731 INFO No eligible non-zero-quantity orders. mode=EXECUTE
+2026-12-16 09:53:25,521 INFO No eligible non-zero-quantity orders. mode=EXECUTE
+2026-12-16 15:19:33,927 INFO mode=EXECUTE accountSeq=1 eligibleOrders=7
+2026-12-16 15:19:33,928 INFO SUBMIT SELL 0243M0 x 4 at MARKET; currentPrice=6980; orderAmount=30480
+2026-12-16 15:19:33,928 INFO SUBMIT SELL 0220B0 x 2 at MARKET; currentPrice=8955; orderAmount=20870
+2026-12-16 15:19:33,929 INFO SUBMIT SELL 498400 x 2 at MARKET; currentPrice=13880; orderAmount=40680
+2026-12-16 15:19:33,929 INFO SUBMIT SELL 0094M0 x 1 at MARKET; currentPrice=11710; orderAmount=18770
+2026-12-16 15:19:33,929 INFO SUBMIT SELL 0262B0 x 3 at MARKET; currentPrice=8560; orderAmount=27200
+2026-12-16 15:19:33,930 INFO SUBMIT SELL 0177R0 x 4 at MARKET; currentPrice=7235; orderAmount=34605
+2026-12-16 15:19:33,930 INFO SUBMIT SELL 472150 x 3 at MARKET; currentPrice=13775; orderAmount=42800
+2026-12-16 15:19:34,105 INFO ACCEPTED SELL 0243M0 x 4
+2026-12-16 15:19:34,775 INFO ACCEPTED SELL 0220B0 x 2
+2026-12-16 15:19:35,435 INFO ACCEPTED SELL 498400 x 2
+2026-12-16 15:19:36,077 INFO ACCEPTED SELL 0094M0 x 1
+2026-12-16 15:19:36,728 INFO ACCEPTED SELL 0262B0 x 3
+2026-12-16 15:19:37,383 INFO ACCEPTED SELL 0177R0 x 4
+2026-12-16 15:19:38,039 INFO ACCEPTED SELL 472150 x 3
+2026-12-16 15:19:38,541 INFO Submission pass complete; check order status in Toss Securities
+2026-12-16 15:28:12,028 INFO No eligible non-zero-quantity orders. mode=EXECUTE
+2026-12-17 09:09:54,806 INFO mode=EXECUTE accountSeq=1 eligibleOrders=9
+2026-12-17 09:09:54,807 INFO SUBMIT SELL 0243M0 x 2 at MARKET; currentPrice=7165; orderAmount=15880
+2026-12-17 09:09:54,807 INFO SUBMIT SELL 0220B0 x 4 at MARKET; currentPrice=9285; orderAmount=39920
+2026-12-17 09:09:54,808 INFO SUBMIT SELL 0198A0 x 2 at MARKET; currentPrice=6310; orderAmount=15910
+2026-12-17 09:09:54,809 INFO SUBMIT SELL 498400 x 3 at MARKET; currentPrice=14155; orderAmount=42895
+2026-12-17 09:09:54,809 INFO SUBMIT SELL 0094M0 x 2 at MARKET; currentPrice=11905; orderAmount=23830
+2026-12-17 09:09:54,809 INFO SUBMIT SELL 0223A0 x 3 at MARKET; currentPrice=7735; orderAmount=28755
+2026-12-17 09:09:54,810 INFO SUBMIT SELL 0262B0 x 2 at MARKET; currentPrice=8720; orderAmount=20240
+2026-12-17 09:09:54,810 INFO SUBMIT SELL 0177R0 x 5 at MARKET; currentPrice=7465; orderAmount=37635
+2026-12-17 09:09:54,810 INFO SUBMIT SELL 472150 x 2 at MARKET; currentPrice=14070; orderAmount=33630
+2026-12-17 09:09:55,013 INFO ACCEPTED SELL 0243M0 x 2
+2026-12-17 09:09:55,895 INFO ACCEPTED SELL 0220B0 x 4
+2026-12-17 09:09:57,092 INFO ACCEPTED SELL 0198A0 x 2
+2026-12-17 09:09:58,029 INFO ACCEPTED SELL 498400 x 3
+2026-12-17 09:09:58,902 INFO ACCEPTED SELL 0094M0 x 2
+2026-12-17 09:09:59,853 INFO ACCEPTED SELL 0223A0 x 3
+2026-12-17 09:10:01,977 INFO ACCEPTED SELL 0262B0 x 2
+2026-12-17 09:10:02,928 INFO ACCEPTED SELL 0177R0 x 5
+2026-12-17 09:10:03,845 INFO ACCEPTED SELL 472150 x 2
+2026-12-17 09:10:04,347 INFO Submission pass complete; check order status in Toss Securities
+2026-12-17 15:19:33,122 INFO mode=EXECUTE accountSeq=1 eligibleOrders=1
+2026-12-17 15:19:33,123 INFO SUBMIT SELL 0223A0 x 1 at MARKET; currentPrice=7760; orderAmount=8800
+2026-12-17 15:19:33,288 INFO ACCEPTED SELL 0223A0 x 1
+2026-12-17 15:19:33,788 INFO Submission pass complete; check order status in Toss Securities
+2026-12-18 11:51:19,941 INFO mode=DRY_RUN accountSeq=1 eligibleOrders=3
+2026-12-18 11:51:19,942 INFO DRY_RUN SELL 0220B0 x 2 at MARKET; currentPrice=9450; orderAmount=20600
+2026-12-18 11:51:19,943 INFO DRY_RUN SELL 0198A0 x 2 at MARKET; currentPrice=6370; orderAmount=12830
+2026-12-18 11:51:19,944 INFO DRY_RUN SELL 0262B0 x 1 at MARKET; currentPrice=8785; orderAmount=10275
+2026-12-18 11:51:19,944 INFO Dry run complete; no orders were submitted
+2026-12-18 15:19:33,299 INFO KRW buying power=1621545; estimated buy principal=7405
+2026-12-18 15:19:33,301 INFO mode=EXECUTE accountSeq=1 eligibleOrders=1
+2026-12-18 15:19:33,301 INFO SUBMIT BUY 0177R0 x 1 at MARKET; currentPrice=7405; orderAmount=-7730
+2026-12-18 15:19:33,502 INFO ACCEPTED BUY 0177R0 x 1
+2026-12-18 15:19:34,003 INFO Submission pass complete; check order status in Toss Securities
+2026-12-21 09:14:25,426 INFO mode=EXECUTE accountSeq=1 eligibleOrders=8
+2026-12-21 09:14:25,426 INFO SUBMIT SELL 0220B0 x 1 at MARKET; currentPrice=9410; orderAmount=16280
+2026-12-21 09:14:25,427 INFO SUBMIT SELL 0198A0 x 4 at MARKET; currentPrice=6460; orderAmount=27140
+2026-12-21 09:14:25,427 INFO SUBMIT SELL 498400 x 1 at MARKET; currentPrice=14300; orderAmount=15800
+2026-12-21 09:14:25,427 INFO SUBMIT SELL 0094M0 x 1 at MARKET; currentPrice=12130; orderAmount=18920
+2026-12-21 09:14:25,428 INFO SUBMIT SELL 0223A0 x 2 at MARKET; currentPrice=7920; orderAmount=21680
+2026-12-21 09:14:25,428 INFO SUBMIT SELL 0262B0 x 1 at MARKET; currentPrice=8825; orderAmount=14875
+2026-12-21 09:14:25,428 INFO SUBMIT SELL 0177R0 x 1 at MARKET; currentPrice=7470; orderAmount=8450
+2026-12-21 09:14:25,428 INFO SUBMIT SELL 472150 x 1 at MARKET; currentPrice=14175; orderAmount=16725
+2026-12-21 09:14:25,811 INFO ACCEPTED SELL 0220B0 x 1
+2026-12-21 09:14:26,451 INFO ACCEPTED SELL 0198A0 x 4
+2026-12-21 09:14:27,133 INFO ACCEPTED SELL 498400 x 1
+2026-12-21 09:14:27,788 INFO ACCEPTED SELL 0094M0 x 1
+2026-12-21 09:14:28,410 INFO ACCEPTED SELL 0223A0 x 2
+2026-12-21 09:14:29,131 INFO ACCEPTED SELL 0262B0 x 1
+2026-12-21 09:14:29,891 INFO ACCEPTED SELL 0177R0 x 1
+2026-12-21 09:14:30,755 INFO ACCEPTED SELL 472150 x 1
+2026-12-21 09:14:31,256 INFO Submission pass complete; check order status in Toss Securities
+2026-12-21 15:19:34,719 INFO mode=EXECUTE accountSeq=1 eligibleOrders=6
+2026-12-21 15:19:34,721 INFO SUBMIT SELL 498400 x 2 at MARKET; currentPrice=14580; orderAmount=30900
+2026-12-21 15:19:34,722 INFO SUBMIT SELL 0094M0 x 1 at MARKET; currentPrice=12290; orderAmount=20070
+2026-12-21 15:19:34,723 INFO SUBMIT SELL 0223A0 x 2 at MARKET; currentPrice=8040; orderAmount=21080
+2026-12-21 15:19:34,723 INFO SUBMIT SELL 0262B0 x 3 at MARKET; currentPrice=9010; orderAmount=27140
+2026-12-21 15:19:34,723 INFO SUBMIT SELL 0177R0 x 3 at MARKET; currentPrice=7640; orderAmount=23760
+2026-12-21 15:19:34,724 INFO SUBMIT SELL 472150 x 2 at MARKET; currentPrice=14515; orderAmount=38590
+2026-12-21 15:19:34,930 INFO ACCEPTED SELL 498400 x 2
+2026-12-21 15:19:35,617 INFO ACCEPTED SELL 0094M0 x 1
+2026-12-21 15:19:36,338 INFO ACCEPTED SELL 0223A0 x 2
+2026-12-21 15:19:37,100 INFO ACCEPTED SELL 0262B0 x 3
+2026-12-21 15:19:37,834 INFO ACCEPTED SELL 0177R0 x 3
+2026-12-21 15:19:38,650 INFO ACCEPTED SELL 472150 x 2
+2026-12-21 15:19:39,151 INFO Submission pass complete; check order status in Toss Securities
+2026-12-22 10:11:30,659 INFO KRW buying power=1858512; estimated buy principal=127525
+2026-12-22 10:11:30,660 INFO mode=EXECUTE accountSeq=1 eligibleOrders=7
+2026-12-22 10:11:30,661 INFO SUBMIT BUY 0220B0 x 1 at MARKET; currentPrice=9175; orderAmount=-18275
+2026-12-22 10:11:30,661 INFO SUBMIT BUY 0198A0 x 2 at MARKET; currentPrice=6340; orderAmount=-17300
+2026-12-22 10:11:30,662 INFO SUBMIT BUY 498400 x 2 at MARKET; currentPrice=14285; orderAmount=-28645
+2026-12-22 10:11:30,663 INFO SUBMIT BUY 0223A0 x 2 at MARKET; currentPrice=7845; orderAmount=-19375
+2026-12-22 10:11:30,664 INFO SUBMIT BUY 0262B0 x 2 at MARKET; currentPrice=8825; orderAmount=-20425
+2026-12-22 10:11:30,665 INFO SUBMIT BUY 0177R0 x 4 at MARKET; currentPrice=7390; orderAmount=-31910
+2026-12-22 10:11:30,665 INFO SUBMIT BUY 472150 x 1 at MARKET; currentPrice=14200; orderAmount=-23200
+2026-12-22 10:11:30,852 INFO ACCEPTED BUY 0220B0 x 1
+2026-12-22 10:11:31,548 INFO ACCEPTED BUY 0198A0 x 2
+2026-12-22 10:11:32,220 INFO ACCEPTED BUY 498400 x 2
+2026-12-22 10:11:32,928 INFO ACCEPTED BUY 0223A0 x 2
+2026-12-22 10:11:33,648 INFO ACCEPTED BUY 0262B0 x 2
+2026-12-22 10:11:34,432 INFO ACCEPTED BUY 0177R0 x 4
+2026-12-22 10:11:35,252 INFO ACCEPTED BUY 472150 x 1
+2026-12-22 10:11:35,753 INFO Submission pass complete; check order status in Toss Securities
+2026-12-22 15:19:32,717 INFO KRW buying power=1730901; estimated buy principal=98100
+2026-12-22 15:19:32,719 INFO mode=EXECUTE accountSeq=1 eligibleOrders=7
+2026-12-22 15:19:32,721 INFO SUBMIT BUY 0243M0 x 1 at MARKET; currentPrice=6945; orderAmount=-13850
+2026-12-22 15:19:32,722 INFO SUBMIT BUY 0220B0 x 2 at MARKET; currentPrice=9075; orderAmount=-19900
+2026-12-22 15:19:32,722 INFO SUBMIT BUY 0198A0 x 2 at MARKET; currentPrice=6285; orderAmount=-13255
+2026-12-22 15:19:32,722 INFO SUBMIT BUY 0223A0 x 3 at MARKET; currentPrice=7690; orderAmount=-23370
+2026-12-22 15:19:32,722 INFO SUBMIT BUY 0262B0 x 1 at MARKET; currentPrice=8760; orderAmount=-10120
+2026-12-22 15:19:32,722 INFO SUBMIT BUY 0177R0 x 2 at MARKET; currentPrice=7255; orderAmount=-20575
+2026-12-22 15:19:32,723 INFO SUBMIT BUY 472150 x 1 at MARKET; currentPrice=14095; orderAmount=-20025
+2026-12-22 15:19:32,905 INFO ACCEPTED BUY 0243M0 x 1
+2026-12-22 15:19:33,672 INFO ACCEPTED BUY 0220B0 x 2
+2026-12-22 15:19:34,398 INFO ACCEPTED BUY 0198A0 x 2
+2026-12-22 15:19:35,102 INFO ACCEPTED BUY 0223A0 x 3
+2026-12-22 15:19:35,826 INFO ACCEPTED BUY 0262B0 x 1
+2026-12-22 15:19:36,591 INFO ACCEPTED BUY 0177R0 x 2
+2026-12-22 15:19:37,282 INFO ACCEPTED BUY 472150 x 1
+2026-12-22 15:19:37,783 INFO Submission pass complete; check order status in Toss Securities
+2026-12-23 15:19:23,106 ERROR Auto order stopped before completion: invalid literal for int() with base 10: '기준금액'
+Traceback (most recent call last):
+  File "c:\Users\jindu\Projects\TOSS-JD\auto_order.py", line 263, in main
+    bases = read_base_prices(BASE_PRICE_FILE)
+  File "c:\Users\jindu\Projects\TOSS-JD\auto_order.py", line 121, in read_base_prices
+    bases[columns[0]] = int(columns[1].replace(",", ""))
+                        ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '기준금액'
+2026-12-24 09:04:47,534 ERROR Auto order stopped before completion: invalid literal for int() with base 10: '기준금액'
+Traceback (most recent call last):
+  File "c:\Users\jindu\Projects\TOSS-JD\auto_order.py", line 263, in main
+    bases = read_base_prices(BASE_PRICE_FILE)
+  File "c:\Users\jindu\Projects\TOSS-JD\auto_order.py", line 121, in read_base_prices
+    bases[columns[0]] = int(columns[1].replace(",", ""))
+                        ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '기준금액'
+2026-12-24 09:12:15,580 ERROR Auto order stopped before completion: invalid literal for int() with base 10: '기준금액'
+Traceback (most recent call last):
+  File "c:\Users\jindu\Projects\TOSS-JD\auto_order.py", line 263, in main
+    bases = read_base_prices(BASE_PRICE_FILE)
+  File "c:\Users\jindu\Projects\TOSS-JD\auto_order.py", line 121, in read_base_prices
+    bases[columns[0]] = int(columns[1].replace(",", ""))
+                        ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '기준금액'
+2026-12-24 09:15:57,840 WARNING SKIP BUY 0223A0 3: prior intent state is SUBMITTED
+2026-12-24 09:15:58,420 INFO mode=EXECUTE accountSeq=1 eligibleOrders=4
+2026-12-24 09:15:58,421 INFO SUBMIT SELL 0219E0 x 2 at MARKET; currentPrice=5840; orderAmount=14800
+2026-12-24 09:15:58,421 INFO SUBMIT SELL 0167B0 x 2 at MARKET; currentPrice=8530; orderAmount=21610
+2026-12-24 09:15:58,422 INFO SUBMIT SELL 0104N0 x 1 at MARKET; currentPrice=15430; orderAmount=18380
+2026-12-24 09:15:58,422 INFO SUBMIT SELL 0177R0 x 1 at MARKET; currentPrice=7350; orderAmount=14300
+2026-12-24 09:15:58,591 INFO ACCEPTED SELL 0219E0 x 2
+2026-12-24 09:15:59,294 INFO ACCEPTED SELL 0167B0 x 2
+2026-12-24 09:15:59,941 INFO ACCEPTED SELL 0104N0 x 1
+2026-12-24 09:16:00,640 INFO ACCEPTED SELL 0177R0 x 1
+2026-12-24 09:16:01,141 INFO Submission pass complete; check order status in Toss Securities
+2026-12-24 15:19:22,946 WARNING SKIP BUY 0223A0 3: prior intent state is SUBMITTED
+2026-12-24 15:19:23,182 INFO KRW buying power=1801472; estimated buy principal=6205
+2026-12-24 15:19:23,486 INFO mode=EXECUTE accountSeq=1 eligibleOrders=4
+2026-12-24 15:19:23,487 INFO SUBMIT SELL 0243M0 x 1 at MARKET; currentPrice=7105; orderAmount=8910
+2026-12-24 15:19:23,489 INFO SUBMIT BUY 0198A0 x 1 at MARKET; currentPrice=6205; orderAmount=-7200
+2026-12-24 15:19:23,489 INFO SUBMIT SELL 0219E0 x 1 at MARKET; currentPrice=5855; orderAmount=8265
+2026-12-24 15:19:23,489 INFO SUBMIT SELL 0177R0 x 1 at MARKET; currentPrice=7355; orderAmount=7635
+2026-12-24 15:19:23,658 INFO ACCEPTED SELL 0243M0 x 1
+2026-12-24 15:19:24,373 INFO ACCEPTED BUY 0198A0 x 1
+2026-12-24 15:19:25,058 INFO ACCEPTED SELL 0219E0 x 1
+2026-12-24 15:19:25,737 INFO ACCEPTED SELL 0177R0 x 1
+2026-12-24 15:19:26,237 INFO Submission pass complete; check order status in Toss Securities
+2026-12-25 15:19:22,847 INFO KRW buying power=1792531; estimated buy principal=497600
+2026-12-25 15:19:22,936 INFO mode=EXECUTE accountSeq=1 eligibleOrders=2
+2026-12-25 15:19:22,938 INFO SUBMIT BUY 0198A0 x 80 at MARKET; currentPrice=6220; orderAmount=-498580
+2026-12-25 15:19:22,939 INFO SUBMIT SELL 0219E0 x 85 at MARKET; currentPrice=5855; orderAmount=502410
+2026-12-25 15:19:23,087 ERROR Order rejected for 0198A0: Toss API returned HTTP 422: �       �VJ-*�/R��V*J-,M-.�LQ�R*0�LO7u1���N35t�S�QJ�OI�����f��&���� �rS���A�o�y�fǫ���������-
+o��������u�=��Z    �� [�us   
+2026-12-25 15:19:23,215 ERROR Order rejected for 0219E0: Toss API returned HTTP 422: �       �VJ-*�/R��V*J-,M-.�LQ�R*�*p1sq�3MK�5/u*R�QJ�OI�����f��&���� �rS���A�o�y�fǫ���������-
+o��������u�=��Z    �� ��eIs   
+2026-12-25 15:19:23,217 INFO Submission pass complete; check order status in Toss Securities

@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "source": "manifest",
+  "generatedAt": "2026-12-25T14:46:47+09:00",
+  "rootName": "logs-dist",
+  "totalFiles": 7,
+  "groups": [
+    "hant",
+    "namu",
+    "toss"
+  ],
+  "files": [
+    {
+      "name": "toss-jw.log",
+      "stem": "toss-jw",
+      "path": "toss-jw.log",
+      "group": "toss",
+      "size": 16475,
+      "lastModified": "2026-12-24T15:19:44+09:00",
+      "lineCount": 205,
+      "levelCounts": {
+        "INFO": 189,
+        "ERROR": 2
+      },
+      "errorCount": 2,
+      "warningCount": 0,
+      "issueHintCount": 0,
+      "dateRange": {
+        "start": "2026-12-15",
+        "end": "2026-12-24"
+      },
+      "dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "latestPreview": "Submission pass complete; check order status in Toss Securities"
+    },
+    {
+      "name": "toss-jm.log",
+      "stem": "toss-jm",
+      "path": "toss-jm.log",
+      "group": "toss",
+      "size": 24278,
+      "lastModified": "2026-12-24T15:19:34+09:00",
+      "lineCount": 316,
+      "levelCounts": {
+        "INFO": 202,
+        "WARNING": 3,
+        "ERROR": 3
+      },
+      "errorCount": 3,
+      "warningCount": 3,
+      "issueHintCount": 0,
+      "dateRange": {
+        "start": "2026-12-15",
+        "end": "2026-12-24"
+      },
+      "dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "latestPreview": "Submission pass complete; check order status in Toss Securities"
+    },
+    {
+      "name": "toss-jd.log",
+      "stem": "toss-jd",
+      "path": "toss-jd.log",
+      "group": "toss",
+      "size": 17663,
+      "lastModified": "2026-12-24T15:19:26+09:00",
+      "lineCount": 221,
+      "levelCounts": {
+        "INFO": 195,
+        "ERROR": 3,
+        "WARNING": 2
+      },
+      "errorCount": 3,
+      "warningCount": 2,
+      "issueHintCount": 0,
+      "dateRange": {
+        "start": "2026-12-15",
+        "end": "2026-12-24"
+      },
+      "dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "latestPreview": "Submission pass complete; check order status in Toss Securities"
+    },
+    {
+      "name": "namu-jw.log",
+      "stem": "namu-jw",
+      "path": "namu-jw.log",
+      "group": "namu",
+      "size": 34288,
+      "lastModified": "2026-12-24T15:19:20+09:00",
+      "lineCount": 104,
+      "levelCounts": {
+        "INFO": 100,
+        "ERROR": 4
+      },
+      "errorCount": 4,
+      "warningCount": 0,
+      "issueHintCount": 0,
+      "dateRange": {
+        "start": "2026-12-14",
+        "end": "2026-12-24"
+      },
+      "dates": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "latestPreview": "체결 완료 후 계좌현황: 주문 후 예수금: 4,118,203원 / 주식 주문가능금액: 4,278,768원"
+    },
+    {
+      "name": "namu-jd.log",
+      "stem": "namu-jd",
+      "path": "namu-jd.log",
+      "group": "namu",
+      "size": 40457,
+      "lastModified": "2026-12-24T15:19:11+09:00",
+      "lineCount": 114,
+      "levelCounts": {
+        "INFO": 111,
+        "ERROR": 3
+      },
+      "errorCount": 3,
+      "warningCount": 0,
+      "issueHintCount": 0,
+      "dateRange": {
+        "start": "2026-12-14",
+        "end": "2026-12-24"
+      },
+      "dates": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "latestPreview": "체결 완료 후 계좌현황: 주문 후 예수금: 2,643,911원 / 주식 주문가능금액: 2,723,184원"
+    },
+    {
+      "name": "namu-jm.log",
+      "stem": "namu-jm",
+      "path": "namu-jm.log",
+      "group": "namu",
+      "size": 14299,
+      "lastModified": "2026-12-24T15:18:54+09:00",
+      "lineCount": 60,
+      "levelCounts": {
+        "INFO": 60
+      },
+      "errorCount": 0,
+      "warningCount": 0,
+      "issueHintCount": 0,
+      "dateRange": {
+        "start": "2026-12-14",
+        "end": "2026-12-24"
+      },
+      "dates": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "latestPreview": "체결 완료 후 계좌현황: 주문 후 예수금: 1,753,956원 / 주식 주문가능금액: 1,744,831원"
+    },
+    {
+      "name": "hant-jm.log",
+      "stem": "hant-jm",
+      "path": "hant-jm.log",
+      "group": "hant",
+      "size": 7091,
+      "lastModified": "2026-12-24T15:18:33+09:00",
+      "lineCount": 55,
+      "levelCounts": {
+        "INFO": 55
+      },
+      "errorCount": 0,
+      "warningCount": 0,
+      "issueHintCount": 1,
+      "dateRange": {
+        "start": "2026-12-21",
+        "end": "2026-12-24"
+      },
+      "dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "latestPreview": "주문 계획을 만들지 못했습니다: KIS HTTP 응답 오류: HTTP 500. EGW00215: 원장에서 허용 가능한 초당 거래건수를 초과하였습니다."
+    }
+  ]
+}
