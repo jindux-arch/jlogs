@@ -1,25 +1,52 @@
 {
   "version": 1,
   "source": "manifest",
-  "generatedAt": "2026-12-25T14:46:47+09:00",
+  "generatedAt": "2026-12-26T12:16:03+09:00",
   "rootName": "logs-dist",
   "totalFiles": 7,
   "groups": [
-    "hant",
-    "namu",
-    "toss"
+    "나무증권",
+    "토스증권",
+    "한투증권"
   ],
   "files": [
     {
-      "name": "toss-jw.log",
-      "stem": "toss-jw",
-      "path": "toss-jw.log",
-      "group": "toss",
-      "size": 16475,
-      "lastModified": "2026-12-24T15:19:44+09:00",
-      "lineCount": 205,
+      "name": "한투증권-Jminyi.log",
+      "stem": "한투증권-Jminyi",
+      "path": "한투증권-Jminyi.log",
+      "group": "한투증권",
+      "size": 7329,
+      "lastModified": "2026-12-25T17:12:58+09:00",
+      "lineCount": 57,
       "levelCounts": {
-        "INFO": 189,
+        "INFO": 57
+      },
+      "errorCount": 0,
+      "warningCount": 0,
+      "issueHintCount": 1,
+      "dateRange": {
+        "start": "2026-12-21",
+        "end": "2026-12-25"
+      },
+      "dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "latestPreview": "실행 차단: 정규장 시간(평일 09:00~15:30)이 아닙니다. 현재 KST 2026-12-25 17:12:58"
+    },
+    {
+      "name": "토스증권-Jwoos.log",
+      "stem": "토스증권-Jwoos",
+      "path": "토스증권-Jwoos.log",
+      "group": "토스증권",
+      "size": 16556,
+      "lastModified": "2026-12-25T15:19:43+09:00",
+      "lineCount": 206,
+      "levelCounts": {
+        "INFO": 190,
         "ERROR": 2
       },
       "errorCount": 2,
@@ -27,7 +54,7 @@
       "issueHintCount": 0,
       "dateRange": {
         "start": "2026-12-15",
-        "end": "2026-12-24"
+        "end": "2026-12-25"
       },
       "dates": [
         "2026-12-15",
@@ -37,20 +64,21 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
-      "latestPreview": "Submission pass complete; check order status in Toss Securities"
+      "latestPreview": "No eligible non-zero-quantity orders. mode=EXECUTE"
     },
     {
-      "name": "toss-jm.log",
-      "stem": "toss-jm",
-      "path": "toss-jm.log",
-      "group": "toss",
-      "size": 24278,
-      "lastModified": "2026-12-24T15:19:34+09:00",
-      "lineCount": 316,
+      "name": "토스증권-Jminyi.log",
+      "stem": "토스증권-Jminyi",
+      "path": "토스증권-Jminyi.log",
+      "group": "토스증권",
+      "size": 24359,
+      "lastModified": "2026-12-25T15:19:33+09:00",
+      "lineCount": 317,
       "levelCounts": {
-        "INFO": 202,
+        "INFO": 203,
         "WARNING": 3,
         "ERROR": 3
       },
@@ -59,7 +87,7 @@
       "issueHintCount": 0,
       "dateRange": {
         "start": "2026-12-15",
-        "end": "2026-12-24"
+        "end": "2026-12-25"
       },
       "dates": [
         "2026-12-15",
@@ -69,29 +97,30 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
-      "latestPreview": "Submission pass complete; check order status in Toss Securities"
+      "latestPreview": "No eligible non-zero-quantity orders. mode=EXECUTE"
     },
     {
-      "name": "toss-jd.log",
-      "stem": "toss-jd",
-      "path": "toss-jd.log",
-      "group": "toss",
-      "size": 17663,
-      "lastModified": "2026-12-24T15:19:26+09:00",
-      "lineCount": 221,
+      "name": "토스증권-Jindux.log",
+      "stem": "토스증권-Jindux",
+      "path": "토스증권-Jindux.log",
+      "group": "토스증권",
+      "size": 18793,
+      "lastModified": "2026-12-25T15:19:23+09:00",
+      "lineCount": 234,
       "levelCounts": {
-        "INFO": 195,
-        "ERROR": 3,
+        "INFO": 200,
+        "ERROR": 5,
         "WARNING": 2
       },
-      "errorCount": 3,
+      "errorCount": 5,
       "warningCount": 2,
       "issueHintCount": 0,
       "dateRange": {
         "start": "2026-12-15",
-        "end": "2026-12-24"
+        "end": "2026-12-25"
       },
       "dates": [
         "2026-12-15",
@@ -101,20 +130,21 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "latestPreview": "Submission pass complete; check order status in Toss Securities"
     },
     {
-      "name": "namu-jw.log",
-      "stem": "namu-jw",
-      "path": "namu-jw.log",
-      "group": "namu",
-      "size": 34288,
-      "lastModified": "2026-12-24T15:19:20+09:00",
-      "lineCount": 104,
+      "name": "나무증권-Jwoos.log",
+      "stem": "나무증권-Jwoos",
+      "path": "나무증권-Jwoos.log",
+      "group": "나무증권",
+      "size": 36636,
+      "lastModified": "2026-12-25T15:19:16+09:00",
+      "lineCount": 106,
       "levelCounts": {
-        "INFO": 100,
+        "INFO": 102,
         "ERROR": 4
       },
       "errorCount": 4,
@@ -122,7 +152,7 @@
       "issueHintCount": 0,
       "dateRange": {
         "start": "2026-12-14",
-        "end": "2026-12-24"
+        "end": "2026-12-25"
       },
       "dates": [
         "2026-12-14",
@@ -133,20 +163,21 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
-      "latestPreview": "체결 완료 후 계좌현황: 주문 후 예수금: 4,118,203원 / 주식 주문가능금액: 4,278,768원"
+      "latestPreview": "주문할 수량이 없거나 오늘 해당 종목 주문을 이미 처리했습니다."
     },
     {
-      "name": "namu-jd.log",
-      "stem": "namu-jd",
-      "path": "namu-jd.log",
-      "group": "namu",
-      "size": 40457,
-      "lastModified": "2026-12-24T15:19:11+09:00",
-      "lineCount": 114,
+      "name": "나무증권-Jindux.log",
+      "stem": "나무증권-Jindux",
+      "path": "나무증권-Jindux.log",
+      "group": "나무증권",
+      "size": 43303,
+      "lastModified": "2026-12-25T15:19:06+09:00",
+      "lineCount": 116,
       "levelCounts": {
-        "INFO": 111,
+        "INFO": 113,
         "ERROR": 3
       },
       "errorCount": 3,
@@ -154,7 +185,7 @@
       "issueHintCount": 0,
       "dateRange": {
         "start": "2026-12-14",
-        "end": "2026-12-24"
+        "end": "2026-12-25"
       },
       "dates": [
         "2026-12-14",
@@ -165,27 +196,28 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
-      "latestPreview": "체결 완료 후 계좌현황: 주문 후 예수금: 2,643,911원 / 주식 주문가능금액: 2,723,184원"
+      "latestPreview": "주문할 수량이 없거나 오늘 해당 종목 주문을 이미 처리했습니다."
     },
     {
-      "name": "namu-jm.log",
-      "stem": "namu-jm",
-      "path": "namu-jm.log",
-      "group": "namu",
-      "size": 14299,
-      "lastModified": "2026-12-24T15:18:54+09:00",
-      "lineCount": 60,
+      "name": "나무증권-Jminyi.log",
+      "stem": "나무증권-Jminyi",
+      "path": "나무증권-Jminyi.log",
+      "group": "나무증권",
+      "size": 14957,
+      "lastModified": "2026-12-25T15:18:54+09:00",
+      "lineCount": 62,
       "levelCounts": {
-        "INFO": 60
+        "INFO": 62
       },
       "errorCount": 0,
       "warningCount": 0,
       "issueHintCount": 0,
       "dateRange": {
         "start": "2026-12-14",
-        "end": "2026-12-24"
+        "end": "2026-12-25"
       },
       "dates": [
         "2026-12-14",
@@ -196,35 +228,10 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
-      "latestPreview": "체결 완료 후 계좌현황: 주문 후 예수금: 1,753,956원 / 주식 주문가능금액: 1,744,831원"
-    },
-    {
-      "name": "hant-jm.log",
-      "stem": "hant-jm",
-      "path": "hant-jm.log",
-      "group": "hant",
-      "size": 7091,
-      "lastModified": "2026-12-24T15:18:33+09:00",
-      "lineCount": 55,
-      "levelCounts": {
-        "INFO": 55
-      },
-      "errorCount": 0,
-      "warningCount": 0,
-      "issueHintCount": 1,
-      "dateRange": {
-        "start": "2026-12-21",
-        "end": "2026-12-24"
-      },
-      "dates": [
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24"
-      ],
-      "latestPreview": "주문 계획을 만들지 못했습니다: KIS HTTP 응답 오류: HTTP 500. EGW00215: 원장에서 허용 가능한 초당 거래건수를 초과하였습니다."
+      "latestPreview": "주문할 수량이 없거나 오늘 해당 종목 주문을 이미 처리했습니다."
     }
   ]
 }
